@@ -1,0 +1,15 @@
+{
+  "base_listing": {"area": "Mulyosari", "property_type": "house", "land_size": 100, "building_size": 120},
+  "comps": [
+    {"sold_id": "SOLD-1", "area": "Mulyosari", "sold_price": 1000000000, "property_type": "house", "land_size": 100, "building_size": 120},
+    {"sold_id": "SOLD-2", "area": "Mulyosari", "sold_price": 1050000000, "property_type": "house", "land_size": 98, "building_size": 118},
+    {"sold_id": "SOLD-3", "area": "Mulyosari", "sold_price": 950000000, "property_type": "house", "land_size": 102, "building_size": 122}
+  ],
+  "cases": [
+    {"price": 800000000, "verdict": "UNDER_MARKET_STRONG"},
+    {"price": 930000000, "verdict": "UNDER_MARKET_WEAK"},
+    {"price": 1000000000, "verdict": "FAIR"},
+    {"price": 1250000000, "verdict": "OVERPRICED"},
+    {"price": 1000000000, "comps": [{"sold_id": "ONLY", "area": "Mulyosari", "sold_price": 1000000000}], "verdict": "INSUFFICIENT_SOLD_COMPS"}
+  ]
+}

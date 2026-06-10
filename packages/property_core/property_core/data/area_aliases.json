@@ -1,0 +1,1478 @@
+{
+  "Surabaya Barat": {
+    "aliases": [
+      "surabaya barat",
+      "sby barat"
+    ],
+    "__groups__": {
+      "Citraland Utama": {
+        "aliases": [
+          "citraland utama"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Citraland Utara": {
+        "aliases": [
+          "citraland utara"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Wiyung": {
+        "aliases": [
+          "wiyung"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Darmo": {
+        "aliases": [
+          "darmo"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Pakuwon Indah": {
+        "aliases": [
+          "pakuwon indah family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Dian Istana": {
+        "aliases": [
+          "dian istana family"
+        ],
+        "verification_status": "confirmed"
+      }
+    },
+    "__micro_areas__": {
+      "District 9": {
+        "aliases": [
+          "district 9"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Buona Vista": {
+        "aliases": [
+          "buona vista"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Stonegate Park": {
+        "aliases": [
+          "stonegate park",
+          "stonegate"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "The Waterfront": {
+        "aliases": [
+          "the waterfront",
+          "wp",
+          "waterfront"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "UC Apartment": {
+        "aliases": [
+          "uc apartment",
+          "cornell",
+          "denver"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Esplanade Park": {
+        "aliases": [
+          "esplanade park",
+          "esplanade"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Bukit Golf Internasional": {
+        "aliases": [
+          "bukit golf internasional",
+          "bgi"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Bukit Golf Mediterranean": {
+        "aliases": [
+          "bukit golf mediterranean"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Somerset": {
+        "aliases": [
+          "somerset",
+          "sommerset"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Woodland": {
+        "aliases": [
+          "woodland",
+          "wl"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Woodland Regency": {
+        "aliases": [
+          "woodland regency"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Alam Hijau": {
+        "aliases": [
+          "alam hijau"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Taman Puspa Raya": {
+        "aliases": [
+          "taman puspa raya",
+          "tpr"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Greenwood": {
+        "aliases": [
+          "greenwood"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Diamond Hill": {
+        "aliases": [
+          "diamond hill"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Kingstown": {
+        "aliases": [
+          "kingstown"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Eastwood": {
+        "aliases": [
+          "eastwood"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Eastwood Regency": {
+        "aliases": [
+          "eastwood regency"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Grand Eastwood": {
+        "aliases": [
+          "grand eastwood"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Bukit Golf": {
+        "aliases": [
+          "bukit golf"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Raffles Garden": {
+        "aliases": [
+          "raffles garden",
+          "raffles",
+          "rafles"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Crystal Golf": {
+        "aliases": [
+          "crystal golf"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Taman Mansion": {
+        "aliases": [
+          "taman mansion"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Stamford Place": {
+        "aliases": [
+          "stamford place",
+          "stamford"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Maxwell": {
+        "aliases": [
+          "maxwell"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Bukit Telaga Golf": {
+        "aliases": [
+          "bukit telaga golf",
+          "ntg"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Fullerton Place": {
+        "aliases": [
+          "fullerton place"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Puri Sentra Raya": {
+        "aliases": [
+          "puri sentra raya",
+          "psr"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Villa Sentra Raya": {
+        "aliases": [
+          "villa sentra raya",
+          "vsr"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Taman International": {
+        "aliases": [
+          "taman international",
+          "iv",
+          "international village",
+          "internasional vilage",
+          "international vilage"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Taman Gapura": {
+        "aliases": [
+          "taman gapura"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Villa Taman Gapura": {
+        "aliases": [
+          "villa taman gapura"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Puri Widya Kencana": {
+        "aliases": [
+          "puri widya kencana",
+          "pwk"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Puri Widya Utama": {
+        "aliases": [
+          "puri widya utama",
+          "pwu"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Queenstown": {
+        "aliases": [
+          "queenstown"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Melrose Place": {
+        "aliases": [
+          "melrose place"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Royal Park": {
+        "aliases": [
+          "royal park"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "South Emerald Mansion": {
+        "aliases": [
+          "south emerald mansion"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "East Emerald Mansion": {
+        "aliases": [
+          "east emerald mansion"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "North Emerald Mansion": {
+        "aliases": [
+          "north emerald mansion"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Bukit Bali": {
+        "aliases": [
+          "bukit bali"
+        ],
+        "group_area": "Citraland Utama",
+        "verification_status": "provisional"
+      },
+      "Pelican Hill": {
+        "aliases": [
+          "pelican hill"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Dempsey Hill": {
+        "aliases": [
+          "dempsey hill"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Bukit Palma": {
+        "aliases": [
+          "bukit palma"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Palma Grandia": {
+        "aliases": [
+          "palma grandia"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Palma Classica": {
+        "aliases": [
+          "palma classica",
+          "palma clasica"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Northwest Hill": {
+        "aliases": [
+          "northwest hill",
+          "nortwest hill"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Northwest Lake": {
+        "aliases": [
+          "northwest lake"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Northwest Central": {
+        "aliases": [
+          "northwest central"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Northwest Park": {
+        "aliases": [
+          "northwest park"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Northwest Garden": {
+        "aliases": [
+          "northwest garden"
+        ],
+        "group_area": "Citraland Utara",
+        "verification_status": "confirmed"
+      },
+      "Grand Harvest": {
+        "aliases": [
+          "grand harvest"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Harvest Link": {
+        "aliases": [
+          "harvest link"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Babatan Pratama": {
+        "aliases": [
+          "babatan pratama"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Taman Pondok Indah": {
+        "aliases": [
+          "tpi",
+          "taman pondok indah"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Citraland Greenlake": {
+        "aliases": [
+          "citraland greenlake",
+          "citraland the greenlake"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Wisata Bukit Mas": {
+        "aliases": [
+          "wisata bukit mas",
+          "wbm"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Prambanan Residence": {
+        "aliases": [
+          "prambanan residence",
+          "prambanan"
+        ],
+        "group_area": "Wiyung",
+        "verification_status": "confirmed"
+      },
+      "Darmo Permai": {
+        "aliases": [
+          "darmo permai"
+        ],
+        "group_area": "Darmo",
+        "verification_status": "confirmed"
+      },
+      "Simpang Darmo Permai Selatan": {
+        "aliases": [
+          "sdps",
+          "simpang darmo permai selatan"
+        ],
+        "group_area": "Darmo",
+        "verification_status": "confirmed"
+      },
+      "Simpang Darmo Permai Utara": {
+        "aliases": [
+          "sdpu",
+          "simpang darmo permai utara"
+        ],
+        "group_area": "Darmo",
+        "verification_status": "confirmed"
+      },
+      "Darmo Harapan": {
+        "aliases": [
+          "darmo harapan"
+        ],
+        "group_area": "Darmo",
+        "verification_status": "confirmed"
+      },
+      "Darmo Baru Barat": {
+        "aliases": [
+          "darmo baru barat",
+          "dbb"
+        ],
+        "group_area": "Darmo",
+        "verification_status": "confirmed"
+      },
+      "Graha Famili": {
+        "aliases": [
+          "graha famili",
+          "graha family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Royal Residence": {
+        "group_area": "Wiyung",
+        "aliases": [
+          "royal residence",
+          "rr"
+        ],
+        "verification_status": "confirmed"
+      },
+      "PTC / Pakuwon Mall Area": {
+        "aliases": [
+          "ptc residential area",
+          "pakuwon mall residential area"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Darmo Graha": {
+        "group_area": "Darmo",
+        "aliases": [
+          "darmo graha"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Universitas Ciputra Area": {
+        "aliases": [
+          "uc",
+          "universitas ciputra"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kupang Indah": {
+        "aliases": [
+          "kupang indah"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kupang Jaya": {
+        "aliases": [
+          "kupang jaya"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Villa Bukit Mas": {
+        "aliases": [
+          "villa bukit mas",
+          "vila bukit mas",
+          "vbm"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Dian Istana": {
+        "aliases": [
+          "dian istana"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Pakuwon Indah": {
+        "aliases": [
+          "pakuwon indah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Vila Valensia": {
+        "aliases": [
+          "villa valensia",
+          "vila valensia"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Vila Regency Bukit Indah": {
+        "aliases": [
+          "villa regency bukit indah",
+          "vila regency bukit indah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Vila Bukit Indah": {
+        "aliases": [
+          "villa bukit indah",
+          "vila bukit indah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Vila Bukit Regency": {
+        "aliases": [
+          "villa bukit regency",
+          "vila bukit regency",
+          "vbr"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Imperial Golf Regency": {
+        "aliases": [
+          "imperial golf regency",
+          "imperial golf regensi"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Lisbon": {
+        "aliases": [
+          "lisbon"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "One Golf Terrace": {
+        "aliases": [
+          "one golf terrace"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "One Golf Resort": {
+        "aliases": [
+          "one golf resort"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Granada": {
+        "aliases": [
+          "granada"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "The Mansion": {
+        "aliases": [
+          "the mansion"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "La Riz Golf Residence": {
+        "aliases": [
+          "la riz",
+          "la riz golf residence"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Waterplace Residence": {
+        "aliases": [
+          "waterplace",
+          "waterplace residence"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon Indah"
+      },
+      "Taman Ratu": {
+        "aliases": [
+          "dian istana taman ratu",
+          "taman ratu"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Taman Kedaton": {
+        "aliases": [
+          "dian istana taman kedaton",
+          "taman kedaton"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Oasia": {
+        "aliases": [
+          "dian istana oasia",
+          "oasia"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "The White House": {
+        "aliases": [
+          "dian istana white house",
+          "the white house dian istana"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "MoCA VRBana": {
+        "aliases": [
+          "moca vrbana",
+          "vrbana"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "MoCA Centra": {
+        "aliases": [
+          "moca centra"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Park Avenue Residence": {
+        "aliases": [
+          "park avenue residence"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Nexus": {
+        "aliases": [
+          "nexus"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      },
+      "Taman Mahkota": {
+        "aliases": [
+          "taman mahkota"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dian Istana"
+      }
+    }
+  },
+  "Surabaya Timur": {
+    "aliases": [
+      "surabaya timur",
+      "sby timur"
+    ],
+    "__groups__": {
+      "Pakuwon City": {
+        "aliases": [
+          "pakuwon city family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Mulyorejo": {
+        "aliases": [
+          "mulyorejo family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kenjeran": {
+        "aliases": [
+          "kenjeran family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Gunung Anyar": {
+        "aliases": [
+          "gunung anyar family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kendangsari": {
+        "aliases": [
+          "kendangsari family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Dharmahusada": {
+        "aliases": [
+          "dharmahusada family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Rungkut / Gunung Anyar": {
+        "aliases": [
+          "rungkut / gunung anyar family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Baruk": {
+        "aliases": [
+          "baruk family"
+        ],
+        "verification_status": "confirmed"
+      }
+    },
+    "__micro_areas__": {
+      "Pakuwon City": {
+        "aliases": [
+          "pakuwon city"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Mulyosari": {
+        "aliases": [
+          "mulyosari"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Sutorejo": {
+        "aliases": [
+          "sutorejo"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kenjeran": {
+        "aliases": [
+          "kenjeran"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Babatan Pantai": {
+        "aliases": [
+          "babatan pantai"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kertajaya": {
+        "aliases": [
+          "kertajaya"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Manyar": {
+        "aliases": [
+          "manyar"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Puri Galaxy": {
+        "aliases": [
+          "puri galaxy",
+          "puri galaxi",
+          "puri galaksi"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Araya": {
+        "aliases": [
+          "araya"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Regency 21": {
+        "aliases": [
+          "regency 21",
+          "regensi 21"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Wisma Permai": {
+        "aliases": [
+          "wisma permai"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Dharmahusada": {
+        "aliases": [
+          "dharmahusada"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dharmahusada"
+      },
+      "Grand Eastern": {
+        "aliases": [
+          "grand eastern"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Keputih": {
+        "aliases": [
+          "keputih"
+        ],
+        "verification_status": "confirmed"
+      },
+      "ITS Area": {
+        "aliases": [
+          "its"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Unair Area": {
+        "aliases": [
+          "unair residential area"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Regency One": {
+        "aliases": [
+          "regency one",
+          "regency 1"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Grand Kenjeran": {
+        "aliases": [
+          "grand kenjeran"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Pantai Mentari": {
+        "aliases": [
+          "pantai mentari"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Wisma Mukti": {
+        "aliases": [
+          "wisma mukti"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Baruk": {
+        "aliases": [
+          "baruk"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Baruk"
+      },
+      "Nirwana Eksekutif": {
+        "aliases": [
+          "nirwana eksekutif",
+          "nirwana executive"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Nirwana Regency": {
+        "aliases": [
+          "nirwana regency",
+          "nirwana regensi"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Rungkut": {
+        "aliases": [
+          "rungkut"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Amesta Living": {
+        "aliases": [
+          "amesta living"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Central Park Merr": {
+        "aliases": [
+          "cpm",
+          "central park merr"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Klampis Semolo": {
+        "aliases": [
+          "klampis semolo"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Griya Asri": {
+        "aliases": [
+          "griya asri",
+          "griya asri pakuwon city",
+          "puri griya asri"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Suvadiva": {
+        "aliases": [
+          "suvadiva"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Florence": {
+        "aliases": [
+          "florence"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Taman Mutiara Laguna": {
+        "aliases": [
+          "taman mutiara laguna",
+          "taman mutiara",
+          "taman permata",
+          "laguna"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Puri Asri": {
+        "aliases": [
+          "puri asri"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Sorrento": {
+        "aliases": [
+          "sorrento"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "San Diego": {
+        "aliases": [
+          "san diego"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "San Antonio": {
+        "aliases": [
+          "san antonio"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Laguna Regency": {
+        "aliases": [
+          "laguna regency"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Virginia Regency": {
+        "aliases": [
+          "virginia regency"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Eastcoast Park": {
+        "aliases": [
+          "eastcoast park"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Eastcoast Residence": {
+        "aliases": [
+          "eastcoast residence"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Educity": {
+        "aliases": [
+          "educity"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Pakuwon City"
+      },
+      "Mulyorejo": {
+        "aliases": [
+          "mulyorejo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Mulyorejo"
+      },
+      "Babatan Kenjeran": {
+        "aliases": [
+          "babatan kenjeran"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kenjeran"
+      },
+      "Ploso Timur": {
+        "aliases": [
+          "ploso timur"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kenjeran"
+      },
+      "Lebak": {
+        "aliases": [
+          "lebak"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kenjeran"
+      },
+      "Gunung Anyar Mas": {
+        "aliases": [
+          "gunung anyar mas"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Gunung Anyar"
+      },
+      "Kendangsari": {
+        "aliases": [
+          "kendangsari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kendangsari"
+      },
+      "Dharmahusada Indah": {
+        "aliases": [
+          "dharmahusada indah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Dharmahusada"
+      },
+      "Purimas": {
+        "aliases": [
+          "purimas"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Rungkut / Gunung Anyar"
+      },
+      "Baruk Utara": {
+        "aliases": [
+          "baruk utara"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Baruk"
+      },
+      "Kejawan Putih Tambak": {
+        "aliases": [
+          "kejawan putih tambak"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Mulyorejo"
+      },
+      "Nginden": {
+        "aliases": [
+          "nginden",
+          "nginden intan",
+          "nginden intan timur"
+        ],
+        "verification_status": "confirmed"
+      }
+    }
+  },
+  "Surabaya Selatan": {
+    "aliases": [
+      "surabaya selatan",
+      "sby selatan"
+    ],
+    "__groups__": {
+      "Jemursari / Wonocolo": {
+        "aliases": [
+          "jemursari / wonocolo family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Wonocolo": {
+        "aliases": [
+          "wonocolo family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Wonokromo / Jagir": {
+        "aliases": [
+          "wonokromo / jagir family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Margorejo": {
+        "aliases": [
+          "margorejo family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Ngagel": {
+        "aliases": [
+          "ngagel family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Ketintang": {
+        "aliases": [
+          "ketintang family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Bungurasih": {
+        "aliases": [
+          "bungurasih family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Tenggilis": {
+        "aliases": [
+          "tenggilis family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Prapen": {
+        "aliases": [
+          "prapen family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kutisari": {
+        "aliases": [
+          "kutisari family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Ahmad Yani": {
+        "aliases": [
+          "ahmad yani family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Gayungan / Gayungsari": {
+        "aliases": [
+          "gayungan family",
+          "gayungsari family"
+        ],
+        "verification_status": "confirmed"
+      },
+      "Kerto Menanggal": {
+        "aliases": [
+          "kerto menanggal family",
+          "kertomenanggal family"
+        ],
+        "verification_status": "confirmed"
+      }
+    },
+    "__micro_areas__": {
+      "Jemursari": {
+        "aliases": [
+          "jemursari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Jemursari Timur": {
+        "aliases": [
+          "jemursari timur"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Jemursari Utara": {
+        "aliases": [
+          "jemursari utara"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Jemursari Selatan": {
+        "aliases": [
+          "jemursari selatan"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Raya Jemursari": {
+        "aliases": [
+          "raya jemursari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Jemur Andayani": {
+        "aliases": [
+          "jemur andayani"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Jemur Wonosari": {
+        "aliases": [
+          "jemur wonosari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Bendul Merisi": {
+        "aliases": [
+          "bendul merisi"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Bendul Merisi Utara": {
+        "aliases": [
+          "bendul merisi utara"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Sidosermo": {
+        "aliases": [
+          "sidosermo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Sidosermo Indah": {
+        "aliases": [
+          "sidosermo indah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Sidosermo PDK": {
+        "aliases": [
+          "sidosermo pdk"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Jemursari / Wonocolo"
+      },
+      "Wonocolo": {
+        "aliases": [
+          "wonocolo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Wonocolo"
+      },
+      "Jagir": {
+        "aliases": [
+          "jagir"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Wonokromo / Jagir"
+      },
+      "Jagir Wonokromo": {
+        "aliases": [
+          "jagir wonokromo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Wonokromo / Jagir"
+      },
+      "Wonokromo": {
+        "aliases": [
+          "wonokromo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Wonokromo / Jagir"
+      },
+      "Margorejo": {
+        "aliases": [
+          "margorejo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Margorejo"
+      },
+      "Ngagel": {
+        "aliases": [
+          "ngagel"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Ngagel"
+      },
+      "Ngagelrejo": {
+        "aliases": [
+          "ngagelrejo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Ngagel"
+      },
+      "Ketintang": {
+        "aliases": [
+          "ketintang"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Ketintang"
+      },
+      "Wisma Bungurasih": {
+        "aliases": [
+          "wisma bungurasih",
+          "wisma bungurasih ii",
+          "bungurasih"
+        ],
+        "group_area": "Bungurasih",
+        "verification_status": "confirmed"
+      },
+      "Tenggilis": {
+        "aliases": [
+          "tenggilis"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Tenggilis"
+      },
+      "Tenggilis Utara": {
+        "aliases": [
+          "tenggilis utara"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Tenggilis"
+      },
+      "Tenggilis Tengah": {
+        "aliases": [
+          "tenggilis tengah"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Tenggilis"
+      },
+      "Tenggilis Mejoyo": {
+        "aliases": [
+          "tenggilis mejoyo"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Tenggilis"
+      },
+      "Prapen": {
+        "aliases": [
+          "prapen"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Prapen"
+      },
+      "Kutisari": {
+        "aliases": [
+          "kutisari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kutisari"
+      },
+      "Kutisari Utara": {
+        "aliases": [
+          "kutisari utara"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kutisari"
+      },
+      "Ahmad Yani": {
+        "aliases": [
+          "ahmad yani",
+          "achmad yani",
+          "a yani",
+          "jl ahmad yani",
+          "jalan ahmad yani",
+          "raya ahmad yani"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Ahmad Yani"
+      },
+      "Gayungsari": {
+        "aliases": [
+          "gayungsari"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Gayungan / Gayungsari"
+      },
+      "Gayungan": {
+        "aliases": [
+          "gayungan"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Gayungan / Gayungsari"
+      },
+      "Kerto Menanggal": {
+        "aliases": [
+          "kerto menanggal",
+          "kertomenanggal",
+          "kerto menanggal selatan",
+          "dukuh menanggal"
+        ],
+        "verification_status": "confirmed",
+        "group_area": "Kerto Menanggal"
+      }
+    }
+  }
+}

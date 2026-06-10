@@ -1,0 +1,18 @@
+[
+  {
+    "request": {"id": "REQ-1", "preferred_area": "Mulyosari", "budget_min": 1000000000, "budget_max": 1500000000, "property_type": "house", "min_bedrooms": 3},
+    "listing": {"listing_id": "LIST-1", "area": "Mulyosari", "price": 1300000000, "property_type": "rumah", "bedrooms": 3, "bathrooms": 2, "status": "ACTIVE"},
+    "min_score": 90,
+    "explanations": ["budget_overlap", "area_match", "property_type_match"]
+  },
+  {
+    "request": {"id": "REQ-2", "preferred_area": "Surabaya Timur", "budget_min": 1000000000, "budget_max": 1600000000, "property_type": "house"},
+    "listing": {"listing_id": "LIST-2", "area": "Manyar", "price": 1500000000, "property_type": "house", "status": "ACTIVE"},
+    "explanations": ["macro_area_match"]
+  },
+  {
+    "request": {"id": "REQ-3", "preferred_area": "Mulyosari", "budget_min": 1000000000, "budget_max": 1600000000, "property_type": "house"},
+    "listing": {"listing_id": "LIST-3", "area": "Mulyosari", "price": 1500000000, "property_type": "ruko", "status": "ACTIVE"},
+    "blocked": ["property_type_mismatch"]
+  }
+]

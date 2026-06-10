@@ -1,0 +1,70 @@
+services:
+  postgres:
+    # Pinned after Slice 9: the floating postgres:16 tag failed on local Docker Desktop,
+    # while the Debian bookworm variant passed migration, seed, backup, and restore checks.
+    image: postgres:16-bookworm
+    environment:
+      POSTGRES_DB: uios_property
+      POSTGRES_USER: uios
+      POSTGRES_PASSWORD: uios_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U uios -d uios_property"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    # Pinned after Slice 9: the floating redis:7 tag failed on local Docker Desktop,
+    # while the Alpine variant passed local health checks.
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  api:
+    build:
+      context: .
+      dockerfile: infra/docker/api.Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  worker:
+    build:
+      context: .
+      dockerfile: infra/docker/worker.Dockerfile
+    env_file:
+      - .env
+    depends_on:
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: infra/docker/web.Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:

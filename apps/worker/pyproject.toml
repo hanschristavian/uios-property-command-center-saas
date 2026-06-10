@@ -1,0 +1,7 @@
+[project]
+name = "uios-property-worker"
+version = "0.1.0"
+description = "Async-ready worker skeleton for UIOS Property Command Center SaaS."
+requires-python = ">=3.12"
+dependencies = ["redis>=5.0"]
+

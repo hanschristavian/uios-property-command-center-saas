@@ -1,0 +1,13 @@
+[project]
+name = "uios-property-core"
+version = "0.1.0"
+description = "Deterministic property parsing, matching, value checks, and safety helpers for UIOS Property Command Center SaaS."
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.package-data]
+property_core = ["data/*.json"]

@@ -1,0 +1,25 @@
+[
+  {
+    "name": "simple_house",
+    "raw": "Dijual rumah Mulyosari harga 1.5M LT120 LB90 KT3 KM2",
+    "area": "Mulyosari",
+    "price": 1500000000,
+    "property_type": "house",
+    "land_size": 120,
+    "building_size": 90,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  {
+    "name": "with_agent_phone_final_price",
+    "raw": "Rumah Pakuwon City LT 100 LB 130 3KT 2KM harga awal 2.2M turun jadi 1.9M CP Maya 0812-1111-2222",
+    "area": "Pakuwon City",
+    "price": 1900000000,
+    "agent_phone": "081211112222"
+  },
+  {
+    "name": "ambiguous_multi_listing",
+    "raw": "1. Rumah Mulyosari harga 1.5M\n2. Rumah Wiyung harga 2M",
+    "warning": "ambiguous_multi_listing_blob"
+  }
+]

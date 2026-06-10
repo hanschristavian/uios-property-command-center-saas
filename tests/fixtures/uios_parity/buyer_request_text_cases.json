@@ -1,0 +1,31 @@
+[
+  {
+    "raw": "cari rumah Pakuwon budget 1.7-1.9M KPR 3 bulan",
+    "area": "Pakuwon",
+    "budget_min": 1700000000,
+    "budget_max": 1900000000,
+    "financing": "kpr",
+    "timeline": "this_quarter",
+    "request_type": "buyer"
+  },
+  {
+    "raw": "butuh rumah Surabaya Timur max 2M",
+    "area": "Surabaya Timur",
+    "budget_min": null,
+    "budget_max": 2000000000,
+    "request_type": "buyer"
+  },
+  {
+    "raw": "Dicari sewa rumah Manyar budget 80-120jt tahunan",
+    "area": "Manyar",
+    "budget_min": 80000000,
+    "budget_max": 120000000,
+    "request_type": "renter"
+  },
+  {
+    "raw": "Dicari rumah Manyar LT 150-200 Budget under 1,5 M Hubungi 0813-2222-3333",
+    "area": "Manyar",
+    "budget_min": null,
+    "budget_max": 1500000000
+  }
+]

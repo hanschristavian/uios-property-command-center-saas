@@ -1,0 +1,183 @@
+{
+  "Babatan Pratama": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Wiyung", "reason": "same Wiyung family" }
+    ]
+  },
+  "Tenggilis": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Tenggilis Mejoyo": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Jemursari": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Raya Jemursari": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Jemursari Timur": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Jemursari Utara": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Jemursari Selatan": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Prapen": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Ahmad Yani": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Sidosermo": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Sidosermo Indah": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Gayungsari": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Gayungan": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Ketintang": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Kutisari": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Kutisari Utara": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Jemur Andayani": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Margorejo": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Kerto Menanggal": {
+    "min_results": 6,
+    "fallbacks": [
+      { "label": "Surabaya Selatan", "reason": "approved Surabaya Selatan macro fallback" }
+    ]
+  },
+  "Mulyosari": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Mulyorejo", "reason": "same Mulyorejo family" },
+      { "label": "Sutorejo", "reason": "nearby East Surabaya family" },
+      { "label": "Babatan Pantai", "reason": "nearby East Surabaya family" }
+    ]
+  },
+  "Pakuwon City": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Sutorejo", "reason": "nearby East Surabaya alternative" },
+      { "label": "Mulyosari", "reason": "nearby East Surabaya alternative" },
+      { "label": "Babatan Pantai", "reason": "nearby East Surabaya alternative" }
+    ]
+  },
+  "Dharmahusada": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Manyar", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Wisma Mukti", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Kertajaya", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Klampis Semolo", "reason": "nearby Dharmahusada-side East Surabaya family" }
+    ]
+  },
+  "Manyar": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Dharmahusada", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Wisma Mukti", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Kertajaya", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Klampis Semolo", "reason": "nearby Dharmahusada-side East Surabaya family" }
+    ]
+  },
+  "Wisma Mukti": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Dharmahusada", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Manyar", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Kertajaya", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Klampis Semolo", "reason": "nearby Dharmahusada-side East Surabaya family" }
+    ]
+  },
+  "Kertajaya": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Dharmahusada", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Manyar", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Wisma Mukti", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Klampis Semolo", "reason": "nearby Dharmahusada-side East Surabaya family" }
+    ]
+  },
+  "Klampis Semolo": {
+    "min_results": 5,
+    "fallbacks": [
+      { "label": "Dharmahusada", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Manyar", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Wisma Mukti", "reason": "nearby Dharmahusada-side East Surabaya family" },
+      { "label": "Kertajaya", "reason": "nearby Dharmahusada-side East Surabaya family" }
+    ]
+  }
+}

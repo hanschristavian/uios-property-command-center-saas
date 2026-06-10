@@ -1,0 +1,15 @@
+[
+  {"raw": "Surabaya Timur", "canonical": "Surabaya Timur", "macro": "Surabaya Timur"},
+  {"raw": "Surabaya Barat", "canonical": "Surabaya Barat", "macro": "Surabaya Barat"},
+  {"raw": "Pakuwon", "canonical": "Pakuwon", "macro": "Surabaya Barat"},
+  {"raw": "Pakuwon City", "canonical": "Pakuwon City", "macro": "Surabaya Timur"},
+  {"raw": "Citraland", "canonical": "Citraland", "macro": "Surabaya Barat"},
+  {"raw": "Mulyosari", "canonical": "Mulyosari", "macro": "Surabaya Timur"},
+  {"raw": "Dharmahusada", "canonical": "Dharmahusada", "macro": "Surabaya Timur"},
+  {"raw": "Manyar", "canonical": "Manyar", "macro": "Surabaya Timur"},
+  {"raw": "Kertajaya", "canonical": "Kertajaya", "macro": "Surabaya Timur"},
+  {"raw": "Klampis", "canonical": "Klampis Semolo", "macro": "Surabaya Timur"},
+  {"raw": "Rungkut", "canonical": "Rungkut", "macro": "Surabaya Timur"},
+  {"raw": "Gunawangsa", "canonical": "Gunung Anyar", "macro": "Surabaya Timur"},
+  {"raw": "Gunung Anyar", "canonical": "Gunung Anyar", "macro": "Surabaya Timur"}
+]

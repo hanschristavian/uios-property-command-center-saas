@@ -1,0 +1,9 @@
+[
+  {"raw": "1.5M", "min": 1500000000, "max": 1500000000},
+  {"raw": "1,5M", "min": 1500000000, "max": 1500000000},
+  {"raw": "1500jt", "min": 1500000000, "max": 1500000000},
+  {"raw": "800jt-1.5M", "min": 800000000, "max": 1500000000},
+  {"raw": "800-1.5M", "min": 800000000, "max": 1500000000, "warning": "left_range_number_interpreted_as_juta"},
+  {"raw": "80-120jt", "rent_context": true, "min": 80000000, "max": 120000000},
+  {"raw": "max 2M nego", "min": null, "max": 2000000000, "warning": "ceiling_budget"}
+]

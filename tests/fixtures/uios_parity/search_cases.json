@@ -1,0 +1,18 @@
+{
+  "listings": [
+    {"listing_id": "LIST-MULYO", "title": "Rumah Mulyosari", "area": "Mulyosari", "price": 1300000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "msg-mulyo", "raw_post_text": "Dijual rumah Mulyosari harga 1.3M"},
+    {"listing_id": "LIST-MANYAR", "title": "Rumah Manyar", "area": "Manyar", "price": 1400000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "msg-manyar", "raw_post_text": "Dijual rumah Manyar harga 1.4M"},
+    {"listing_id": "LIST-WIYUNG", "title": "Rumah Wiyung", "area": "Wiyung", "price": 1900000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "msg-wiyung"},
+    {"listing_id": "LIST-WIYUNG-OVER", "title": "Rumah Wiyung mahal", "area": "Wiyung", "price": 3500000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "msg-wiyung-over"},
+    {"listing_id": "LIST-SOLD", "title": "Rumah Mulyosari Sold", "area": "Mulyosari", "price": 1200000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "msg-sold"},
+    {"listing_id": "LIST-DUP-A", "title": "Rumah Manyar repost", "area": "Manyar", "price": 1400000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "dup-key", "created_at": "2026-05-01T10:00:00+07:00"},
+    {"listing_id": "LIST-DUP-B", "title": "Rumah Manyar repost newer", "area": "Manyar", "price": 1400000000, "property_type": "house", "status": "ACTIVE", "source_message_key": "dup-key", "created_at": "2026-05-02T10:00:00+07:00"}
+  ],
+  "sold_comps": [
+    {"sold_id": "SOLD-COMP-1", "source_message_key": "msg-sold", "area": "Mulyosari", "sold_price": 1200000000}
+  ],
+  "buyer_requests": [
+    {"id": "REQ-MULYO", "preferred_area": "Mulyosari", "budget_min": 1000000000, "budget_max": 1500000000, "property_type": "house", "request_type": "BUYER"},
+    {"id": "REQ-WEST", "preferred_area": "Surabaya Barat", "budget_min": 1500000000, "budget_max": 2000000000, "property_type": "house", "request_type": "BUYER"}
+  ]
+}
