@@ -62,6 +62,7 @@ FAIL_PHRASES = [
     "Menunggu approval",
     "Approval tidak mengirim",
     "data dijaga per tenant",
+    "Mode kirim nonaktif",
     "Kirim Nonaktif",
     "Permintaan Buyer",
     "Event Email",
